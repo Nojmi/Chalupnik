@@ -41,19 +41,19 @@
    "region": "cesky-raj",
    "region_label": "Český ráj",
    "file": "cesky-raj.json",
-   "listing_count": 981,
-   "active_count": 972,
-   "last_updated": "2026-11-15T11:12:31.630486+00:00",
+   "listing_count": 984,
+   "active_count": 970,
+   "last_updated": "2026-12-01T21:25:39.759337+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-11-15T11:12:31.630486+00:00",
-    "chata.cz": "2026-11-15T11:12:31.630486+00:00",
-    "cs-chalupy.cz": "2026-11-15T11:12:31.630486+00:00"
+    "e-chalupy.cz": "2026-12-01T21:25:39.759337+00:00",
+    "chata.cz": "2026-12-01T21:25:39.759337+00:00",
+    "cs-chalupy.cz": "2026-12-01T21:25:39.759337+00:00"
    },
    "kraje": {
     "Jihočeský": 1,
-    "Královéhradecký": 295,
-    "Liberecký": 560,
-    "Středočeský": 103,
+    "Královéhradecký": 292,
+    "Liberecký": 553,
+    "Středočeský": 99,
     "Ústecký": 22
    }
   },
