@@ -14,9 +14,9 @@
     "cs-chalupy.cz": "2026-12-01T21:17:19.919548+00:00"
    },
    "kraje": {
-    "Moravskoslezský": 532,
+    "Moravskoslezský": 560,
     "Olomoucký": 1,
-    "Zlínský": 642
+    "Zlínský": 663
    }
   },
   {
@@ -34,7 +34,7 @@
    "kraje": {
     "Jihočeský": 1,
     "Liberecký": 195,
-    "Ústecký": 433
+    "Ústecký": 441
    }
   },
   {
@@ -51,9 +51,9 @@
    },
    "kraje": {
     "Jihočeský": 1,
-    "Královéhradecký": 292,
-    "Liberecký": 553,
-    "Středočeský": 99,
+    "Královéhradecký": 297,
+    "Liberecký": 561,
+    "Středočeský": 103,
     "Ústecký": 22
    }
   },
@@ -71,8 +71,8 @@
    },
    "kraje": {
     "Jihomoravský": 2,
-    "Moravskoslezský": 659,
-    "Olomoucký": 1192,
+    "Moravskoslezský": 684,
+    "Olomoucký": 1237,
     "Pardubický": 137,
     "Zlínský": 10
    }
@@ -91,7 +91,7 @@
    },
    "kraje": {
     "Jihočeský": 1,
-    "Liberecký": 798
+    "Liberecký": 831
    }
   },
   {
@@ -108,7 +108,7 @@
    },
    "kraje": {
     "Jihomoravský": 1,
-    "Jihočeský": 2314,
+    "Jihočeský": 2354,
     "Liberecký": 2,
     "Plzeňský": 18,
     "Středočeský": 18,
@@ -128,12 +128,12 @@
     "cs-chalupy.cz": "2026-12-01T21:22:54.732060+00:00"
    },
    "kraje": {
-    "Jihomoravský": 1849,
+    "Jihomoravský": 1968,
     "Jihočeský": 1,
-    "Olomoucký": 34,
+    "Olomoucký": 36,
     "Plzeňský": 1,
-    "Vysočina": 15,
-    "Zlínský": 319
+    "Vysočina": 43,
+    "Zlínský": 340
    }
   },
   {
@@ -149,8 +149,8 @@
     "cs-chalupy.cz": "2026-12-01T21:08:20.782603+00:00"
    },
    "kraje": {
-    "Královéhradecký": 791,
-    "Liberecký": 553
+    "Královéhradecký": 826,
+    "Liberecký": 576
    }
   },
   {
@@ -166,9 +166,9 @@
     "cs-chalupy.cz": "2026-12-01T21:34:09.732267+00:00"
    },
    "kraje": {
-    "Karlovarský": 371,
+    "Karlovarský": 379,
     "Liberecký": 36,
-    "Ústecký": 399
+    "Ústecký": 410
    }
   },
   {
@@ -185,10 +185,10 @@
    },
    "kraje": {
     "Jihomoravský": 21,
-    "Královéhradecký": 999,
+    "Královéhradecký": 1018,
     "Liberecký": 6,
     "Olomoucký": 48,
-    "Pardubický": 897,
+    "Pardubický": 909,
     "Středočeský": 8,
     "Vysočina": 32
    }
@@ -198,11 +198,11 @@
    "region_label": "Ostatní nabídky",
    "file": "ostatni.json",
    "listing_count": 147,
-   "active_count": 144,
-   "last_updated": "2026-11-15T11:38:59.177909+00:00",
+   "active_count": 143,
+   "last_updated": "2026-12-01T21:54:00.679394+00:00",
    "sources_updated": {
     "e-chalupy.cz": null,
-    "chata.cz": "2026-11-15T11:38:59.177909+00:00",
+    "chata.cz": "2026-12-01T21:54:00.679394+00:00",
     "cs-chalupy.cz": null
    },
    "kraje": {
@@ -237,7 +237,7 @@
     "Pardubický": 18,
     "Plzeňský": 17,
     "Praha": 25,
-    "Středočeský": 708,
+    "Středočeský": 754,
     "Vysočina": 14,
     "Ústecký": 42
    }
@@ -255,9 +255,9 @@
     "cs-chalupy.cz": "2026-12-01T21:03:55.855411+00:00"
    },
    "kraje": {
-    "Jihočeský": 842,
+    "Jihočeský": 856,
     "Karlovarský": 145,
-    "Plzeňský": 669,
+    "Plzeňský": 676,
     "Středočeský": 13,
     "Ústecký": 29
    }
@@ -275,11 +275,11 @@
     "cs-chalupy.cz": "2026-12-01T21:37:38.823179+00:00"
    },
    "kraje": {
-    "Jihomoravský": 48,
+    "Jihomoravský": 53,
     "Jihočeský": 33,
-    "Pardubický": 250,
+    "Pardubický": 254,
     "Středočeský": 11,
-    "Vysočina": 890
+    "Vysočina": 911
    }
   }
  ]
