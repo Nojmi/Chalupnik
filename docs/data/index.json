@@ -246,18 +246,18 @@
    "region": "sumava",
    "region_label": "Šumava",
    "file": "sumava.json",
-   "listing_count": 1738,
-   "active_count": 1713,
-   "last_updated": "2026-11-15T10:53:59.001709+00:00",
+   "listing_count": 1746,
+   "active_count": 1706,
+   "last_updated": "2026-12-01T21:03:55.855411+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-11-15T10:53:59.001709+00:00",
-    "chata.cz": "2026-11-15T10:53:59.001709+00:00",
-    "cs-chalupy.cz": "2026-11-15T10:53:59.001709+00:00"
+    "e-chalupy.cz": "2026-12-01T21:03:55.855411+00:00",
+    "chata.cz": "2026-12-01T21:03:55.855411+00:00",
+    "cs-chalupy.cz": "2026-12-01T21:03:55.855411+00:00"
    },
    "kraje": {
-    "Jihočeský": 854,
+    "Jihočeský": 842,
     "Karlovarský": 145,
-    "Plzeňský": 670,
+    "Plzeňský": 669,
     "Středočeský": 13,
     "Ústecký": 29
    }
