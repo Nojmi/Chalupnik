@@ -222,13 +222,13 @@
    "region": "stredni-cechy",
    "region_label": "Střední Čechy",
    "file": "stredni-cechy.json",
-   "listing_count": 915,
-   "active_count": 893,
-   "last_updated": "2026-12-01T21:45:43.358044+00:00",
+   "listing_count": 919,
+   "active_count": 890,
+   "last_updated": "2026-12-15T23:47:52.601452+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:45:43.358044+00:00",
-    "chata.cz": "2026-12-01T21:45:43.358044+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:45:43.358044+00:00"
+    "e-chalupy.cz": "2026-12-15T23:47:52.601452+00:00",
+    "chata.cz": "2026-12-15T23:47:52.601452+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:47:52.601452+00:00"
    },
    "kraje": {
     "Jihočeský": 27,
@@ -236,8 +236,8 @@
     "Liberecký": 3,
     "Pardubický": 18,
     "Plzeňský": 17,
-    "Praha": 25,
-    "Středočeský": 754,
+    "Praha": 26,
+    "Středočeský": 711,
     "Vysočina": 14,
     "Ústecký": 42
    }
