@@ -81,17 +81,17 @@
    "region": "jizerske-hory",
    "region_label": "Jizerské hory",
    "file": "jizerske-hory.json",
-   "listing_count": 838,
-   "active_count": 814,
-   "last_updated": "2026-12-01T21:27:56.686010+00:00",
+   "listing_count": 844,
+   "active_count": 812,
+   "last_updated": "2026-12-15T23:29:05.425770+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:27:56.686010+00:00",
-    "chata.cz": "2026-12-01T21:27:56.686010+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:27:56.686010+00:00"
+    "e-chalupy.cz": "2026-12-15T23:29:05.425770+00:00",
+    "chata.cz": "2026-12-15T23:29:05.425770+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:29:05.425770+00:00"
    },
    "kraje": {
     "Jihočeský": 1,
-    "Liberecký": 831
+    "Liberecký": 804
    }
   },
   {
