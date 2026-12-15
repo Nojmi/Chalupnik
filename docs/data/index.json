@@ -175,20 +175,20 @@
    "region": "orlicke-hory",
    "region_label": "Orlické hory",
    "file": "orlicke-hory.json",
-   "listing_count": 2046,
-   "active_count": 2010,
-   "last_updated": "2026-12-01T21:41:10.484749+00:00",
+   "listing_count": 2058,
+   "active_count": 2008,
+   "last_updated": "2026-12-15T23:42:42.186922+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:41:10.484749+00:00",
-    "chata.cz": "2026-12-01T21:41:10.484749+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:41:10.484749+00:00"
+    "e-chalupy.cz": "2026-12-15T23:42:42.186922+00:00",
+    "chata.cz": "2026-12-15T23:42:42.186922+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:42:42.186922+00:00"
    },
    "kraje": {
     "Jihomoravský": 21,
-    "Královéhradecký": 1018,
+    "Královéhradecký": 1007,
     "Liberecký": 6,
     "Olomoucký": 48,
-    "Pardubický": 909,
+    "Pardubický": 901,
     "Středočeský": 8,
     "Vysočina": 32
    }
