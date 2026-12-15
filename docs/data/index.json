@@ -61,19 +61,19 @@
    "region": "jeseniky",
    "region_label": "Jeseníky",
    "file": "jeseniky.json",
-   "listing_count": 2072,
-   "active_count": 2034,
-   "last_updated": "2026-12-01T21:13:29.105127+00:00",
+   "listing_count": 2081,
+   "active_count": 2031,
+   "last_updated": "2026-12-15T23:14:03.766924+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:13:29.105127+00:00",
-    "chata.cz": "2026-12-01T21:13:29.105127+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:13:29.105127+00:00"
+    "e-chalupy.cz": "2026-12-15T23:14:03.766924+00:00",
+    "chata.cz": "2026-12-15T23:14:03.766924+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:14:03.766924+00:00"
    },
    "kraje": {
     "Jihomoravský": 2,
-    "Moravskoslezský": 684,
-    "Olomoucký": 1237,
-    "Pardubický": 137,
+    "Moravskoslezský": 663,
+    "Olomoucký": 1195,
+    "Pardubický": 139,
     "Zlínský": 10
    }
   },
