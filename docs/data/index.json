@@ -157,18 +157,18 @@
    "region": "krusne-hory",
    "region_label": "Krušné hory",
    "file": "krusne-hory.json",
-   "listing_count": 827,
+   "listing_count": 833,
    "active_count": 805,
-   "last_updated": "2026-12-01T21:34:09.732267+00:00",
+   "last_updated": "2026-12-15T23:36:00.579217+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:34:09.732267+00:00",
-    "chata.cz": "2026-12-01T21:34:09.732267+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:34:09.732267+00:00"
+    "e-chalupy.cz": "2026-12-15T23:36:00.579217+00:00",
+    "chata.cz": "2026-12-15T23:36:00.579217+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:36:00.579217+00:00"
    },
    "kraje": {
-    "Karlovarský": 379,
-    "Liberecký": 36,
-    "Ústecký": 410
+    "Karlovarský": 375,
+    "Liberecký": 37,
+    "Ústecký": 400
    }
   },
   {
