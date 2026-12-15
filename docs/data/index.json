@@ -266,20 +266,20 @@
    "region": "vysocina",
    "region_label": "Vysočina",
    "file": "vysocina.json",
-   "listing_count": 1265,
-   "active_count": 1254,
-   "last_updated": "2026-12-01T21:37:38.823179+00:00",
+   "listing_count": 1270,
+   "active_count": 1253,
+   "last_updated": "2026-12-15T23:38:55.197074+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-01T21:37:38.823179+00:00",
-    "chata.cz": "2026-12-01T21:37:38.823179+00:00",
-    "cs-chalupy.cz": "2026-12-01T21:37:38.823179+00:00"
+    "e-chalupy.cz": "2026-12-15T23:38:55.197074+00:00",
+    "chata.cz": "2026-12-15T23:38:55.197074+00:00",
+    "cs-chalupy.cz": "2026-12-15T23:38:55.197074+00:00"
    },
    "kraje": {
-    "Jihomoravský": 53,
+    "Jihomoravský": 48,
     "Jihočeský": 33,
-    "Pardubický": 254,
+    "Pardubický": 252,
     "Středočeský": 11,
-    "Vysočina": 911
+    "Vysočina": 893
    }
   }
  ]
