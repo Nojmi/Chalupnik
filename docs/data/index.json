@@ -98,17 +98,17 @@
    "region": "jizni-cechy",
    "region_label": "Jižní Čechy",
    "file": "jizni-cechy.json",
-   "listing_count": 2441,
-   "active_count": 2366,
-   "last_updated": "2026-12-15T23:34:04.881881+00:00",
+   "listing_count": 2448,
+   "active_count": 2357,
+   "last_updated": "2027-01-01T11:32:02.756534+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-15T23:34:04.881881+00:00",
-    "chata.cz": "2026-12-15T23:34:04.881881+00:00",
-    "cs-chalupy.cz": "2026-12-15T23:34:04.881881+00:00"
+    "e-chalupy.cz": "2027-01-01T11:32:02.756534+00:00",
+    "chata.cz": "2027-01-01T11:32:02.756534+00:00",
+    "cs-chalupy.cz": "2027-01-01T11:32:02.756534+00:00"
    },
    "kraje": {
     "Jihomoravský": 1,
-    "Jihočeský": 2360,
+    "Jihočeský": 2327,
     "Liberecký": 2,
     "Plzeňský": 18,
     "Středočeský": 18,
