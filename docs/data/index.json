@@ -119,21 +119,21 @@
    "region": "jizni-morava",
    "region_label": "Jižní Morava",
    "file": "jizni-morava.json",
-   "listing_count": 2404,
-   "active_count": 2346,
-   "last_updated": "2026-12-15T23:24:01.833342+00:00",
+   "listing_count": 2405,
+   "active_count": 2325,
+   "last_updated": "2027-01-01T11:23:10.745279+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-15T23:24:01.833342+00:00",
-    "chata.cz": "2026-12-15T23:24:01.833342+00:00",
-    "cs-chalupy.cz": "2026-12-15T23:24:01.833342+00:00"
+    "e-chalupy.cz": "2027-01-01T11:23:10.745279+00:00",
+    "chata.cz": "2027-01-01T11:23:10.745279+00:00",
+    "cs-chalupy.cz": "2027-01-01T11:23:10.745279+00:00"
    },
    "kraje": {
-    "Jihomoravský": 1973,
+    "Jihomoravský": 1856,
     "Jihočeský": 1,
-    "Olomoucký": 36,
+    "Olomoucký": 34,
     "Plzeňský": 1,
-    "Vysočina": 43,
-    "Zlínský": 342
+    "Vysočina": 15,
+    "Zlínský": 322
    }
   },
   {
