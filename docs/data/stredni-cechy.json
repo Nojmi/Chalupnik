@@ -97,7 +97,8 @@
      "oplocení",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -110,7 +111,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ0609",
@@ -190,7 +191,8 @@
      "povlečení",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -203,7 +205,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ0822",
@@ -270,7 +272,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -283,7 +286,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ1179",
@@ -413,7 +416,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -426,7 +430,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ1636",
@@ -489,7 +493,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -502,7 +507,7 @@
     "from": "2026-11-07",
     "to": "2026-11-14"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ2564",
@@ -571,7 +576,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -581,7 +587,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ4706",
@@ -649,7 +655,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -662,7 +669,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ4835",
@@ -723,7 +730,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -733,7 +741,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ5453",
@@ -790,7 +798,8 @@
      "parkování",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -803,7 +812,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ5820",
@@ -867,7 +876,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -880,7 +890,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ5926",
@@ -944,7 +954,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -957,7 +968,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ6302",
@@ -1025,7 +1036,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1038,7 +1050,7 @@
     "from": "2026-11-21",
     "to": "2026-11-28"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ6305",
@@ -1101,7 +1113,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1114,7 +1127,7 @@
     "from": "2026-11-21",
     "to": "2026-11-28"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ6650",
@@ -1170,7 +1183,8 @@
      "parkování",
      "povlečení",
      "oplocení"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1183,7 +1197,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ6651",
@@ -1239,7 +1253,8 @@
      "parkování",
      "povlečení",
      "oplocení"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1252,7 +1267,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ7013",
@@ -1307,7 +1322,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1320,7 +1336,7 @@
     "from": "2026-12-19",
     "to": "2026-12-26"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ7595",
@@ -1371,7 +1387,8 @@
      "lyžárna/kolárna",
      "parkování",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1384,7 +1401,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ7685",
@@ -1451,7 +1468,8 @@
      "lyžárna/kolárna",
      "parkování",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1464,7 +1482,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ7748",
@@ -1522,7 +1540,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1535,7 +1554,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ7808",
@@ -1604,7 +1623,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1614,7 +1634,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8090",
@@ -1685,7 +1705,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1698,7 +1719,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8107",
@@ -1744,7 +1765,8 @@
     "amenities_original": [
      "vyžití pro děti",
      "parkování"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1757,7 +1779,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8112",
@@ -1818,7 +1840,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1828,7 +1851,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8136",
@@ -1906,7 +1929,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1919,7 +1943,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8144",
@@ -1980,7 +2004,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -1990,7 +2015,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8150",
@@ -2063,7 +2088,8 @@
      "parkování",
      "povlečení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2076,7 +2102,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8154",
@@ -2160,7 +2186,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2173,7 +2200,7 @@
     "from": "2026-12-19",
     "to": "2026-12-26"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8155",
@@ -2246,7 +2273,8 @@
      "parkování",
      "povlečení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2259,7 +2287,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8362",
@@ -2326,7 +2354,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2336,7 +2365,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8371",
@@ -2429,7 +2458,8 @@
      "oplocení",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2442,7 +2472,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8461",
@@ -2503,7 +2533,8 @@
      "povlečení",
      "oplocení",
      "sauna"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2516,7 +2547,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8466",
@@ -2578,7 +2609,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2591,7 +2623,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8540",
@@ -2649,7 +2681,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2662,7 +2695,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8545",
@@ -2719,7 +2752,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2732,7 +2766,7 @@
     "from": "2026-12-19",
     "to": "2026-12-26"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8550",
@@ -2804,7 +2838,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2817,7 +2852,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8552",
@@ -2887,7 +2922,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2900,7 +2936,7 @@
     "from": "2026-12-05",
     "to": "2026-12-12"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8576",
@@ -2975,7 +3011,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -2985,7 +3022,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8579",
@@ -3056,7 +3093,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3066,7 +3104,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8580",
@@ -3137,7 +3175,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3147,7 +3186,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8581",
@@ -3216,7 +3255,8 @@
      "oplocení",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3226,7 +3266,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8594",
@@ -3355,7 +3395,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3368,7 +3409,7 @@
     "from": "2026-11-07",
     "to": "2026-11-14"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8627",
@@ -3421,7 +3462,8 @@
      "parkování",
      "povlečení",
      "oplocení"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3434,7 +3476,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8631",
@@ -3497,7 +3539,8 @@
      "povlečení",
      "oplocení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3510,7 +3553,7 @@
     "from": "2027-01-02",
     "to": "2027-01-09"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8661",
@@ -3576,7 +3619,8 @@
      "vířivka",
      "sauna",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3589,7 +3633,7 @@
     "from": "2026-12-19",
     "to": "2026-12-26"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8683",
@@ -3657,7 +3701,8 @@
      "parkování",
      "povlečení",
      "krb"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3670,7 +3715,7 @@
     "from": "2026-10-17",
     "to": "2026-10-24"
    },
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "chata.cz:CZ8721",
@@ -3723,7 +3768,8 @@
      "parkování",
      "povlečení",
      "oplocení"
-    ]
+    ],
+    "kraj_hint": "Středočeský"
    },
    "okres": null,
    "gps": null,
@@ -3733,7 +3779,7 @@
    "price_note": null,
    "price_as_of": null,
    "price_term": null,
-   "kraj": null
+   "kraj": "Středočeský"
   },
   {
    "id": "cs-chalupy.cz:1C-004",
