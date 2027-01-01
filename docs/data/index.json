@@ -140,17 +140,17 @@
    "region": "krkonose",
    "region_label": "Krkonoše",
    "file": "krkonose.json",
-   "listing_count": 1415,
-   "active_count": 1384,
-   "last_updated": "2026-12-15T23:09:06.009681+00:00",
+   "listing_count": 1421,
+   "active_count": 1386,
+   "last_updated": "2027-01-01T11:08:31.664138+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-15T23:09:06.009681+00:00",
-    "chata.cz": "2026-12-15T23:09:06.009681+00:00",
-    "cs-chalupy.cz": "2026-12-15T23:09:06.009681+00:00"
+    "e-chalupy.cz": "2027-01-01T11:08:31.664138+00:00",
+    "chata.cz": "2027-01-01T11:08:31.664138+00:00",
+    "cs-chalupy.cz": "2027-01-01T11:08:31.664138+00:00"
    },
    "kraje": {
-    "Královéhradecký": 829,
-    "Liberecký": 583
+    "Královéhradecký": 798,
+    "Liberecký": 562
    }
   },
   {
