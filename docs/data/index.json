@@ -23,18 +23,18 @@
    "region": "ceske-svycarsko",
    "region_label": "České Švýcarsko",
    "file": "ceske-svycarsko.json",
-   "listing_count": 639,
-   "active_count": 625,
-   "last_updated": "2026-12-15T23:44:58.480885+00:00",
+   "listing_count": 642,
+   "active_count": 624,
+   "last_updated": "2027-01-01T11:42:40.611832+00:00",
    "sources_updated": {
-    "e-chalupy.cz": "2026-12-15T23:44:58.480885+00:00",
-    "chata.cz": "2026-12-15T23:44:58.480885+00:00",
-    "cs-chalupy.cz": "2026-12-15T23:44:58.480885+00:00"
+    "e-chalupy.cz": "2027-01-01T11:42:40.611832+00:00",
+    "chata.cz": "2027-01-01T11:42:40.611832+00:00",
+    "cs-chalupy.cz": "2027-01-01T11:42:40.611832+00:00"
    },
    "kraje": {
     "Jihočeský": 1,
-    "Liberecký": 196,
-    "Ústecký": 442
+    "Liberecký": 197,
+    "Ústecký": 435
    }
   },
   {
